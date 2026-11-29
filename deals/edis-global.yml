@@ -5,7 +5,10 @@ discount: 25% off annual VPS orders at eight locations
 code: EDIS-BF-2026
 starts: 2026-11-24
 ends: 2026-12-06
-description: A VPS hosting provider with servers in many cities, including Vienna, Warsaw, Sofia and New York.
-image:
+description: A VPS hosting provider with servers in many cities, including Vienna, Warsaw, Sofia and New York
+image: https://www.edisglobal.com/images/black-friday-2026-gift.png
 logo:
-relation: No relation
+relation: I found it and have no relation to it
+added: 2026-11-29
+submitter: meSingh
+source: #124
