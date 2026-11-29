@@ -2162,6 +2162,20 @@
    "added": "2026-11-26"
   },
   {
+   "id": "vue-pdf-viewer",
+   "name": "Vue PDF Viewer",
+   "url": "https://www.vue-pdf-viewer.dev/pricing",
+   "category": "dev",
+   "discount": "50% off Viewer and Viewer & Annotation licenses",
+   "code": "BFCM2026",
+   "starts": "2026-11-01",
+   "ends": "2026-12-01",
+   "description": "PDF viewer component for Vue apps, with an optional annotation plug-in. Perpetual license",
+   "added": "2026-11-29",
+   "image": "https://www.vue-pdf-viewer.dev/vue-pdf-viewer-sharable-cover.webp",
+   "logo": "https://www.vue-pdf-viewer.dev/favicon.ico"
+  },
+  {
    "id": "vue-school",
    "name": "Vue School",
    "url": "https://vueschool.io/sales/blackfriday",
