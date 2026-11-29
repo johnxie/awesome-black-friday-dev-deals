@@ -6,6 +6,9 @@ code: BF20
 starts: 2026-11-29
 ends: 2026-12-01
 description: Mac app for asking questions about PDFs and documents, with answers that point to the source pages, using local models or your own API key
-image:
+image: https://pdfpals.com/assets/og-image-7.png?v=8
 logo:
-relation: No relation
+relation: I found it and have no relation to it
+added: 2026-11-29
+submitter: meSingh
+source: #115

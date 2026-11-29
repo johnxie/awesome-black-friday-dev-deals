@@ -268,6 +268,20 @@
    "added": ""
   },
   {
+   "id": "boltai",
+   "name": "BoltAI",
+   "url": "https://boltai.com/pricing",
+   "category": "ai",
+   "discount": "40% off Pro and Lifetime licences",
+   "code": "BFCM2026",
+   "starts": "2026-11-29",
+   "ends": "2026-12-01",
+   "description": "Native Mac app for chatting with ChatGPT, Claude, Gemini and local models, with agents and projects, sold as a one-time licence",
+   "added": "2026-11-29",
+   "image": "https://boltai.com/assets/og-image-7.jpg",
+   "logo": "https://boltai.com/images/apple-touch-icon.png"
+  },
+  {
    "id": "bordfeed",
    "name": "Bordfeed",
    "url": "https://bordfeed.com/black-friday",
@@ -1314,6 +1328,33 @@
    "description": "Software that runs Windows, Linux and other operating systems in virtual machines on a Mac",
    "added": "2026-11-28",
    "logo": "https://www.parallels.com/static/pl/typo3conf/ext/prls_theme/Resources/Public/theme/res/img/favicon/apple-touch-icon.png"
+  },
+  {
+   "id": "paste",
+   "name": "Paste",
+   "url": "https://pasteapp.io/black-friday-2026",
+   "category": "productivity",
+   "discount": "50% off the first year of the annual plan",
+   "code": "BLACKFRIDAY2026",
+   "starts": "2026-11-20",
+   "ends": "2026-12-01",
+   "description": "Clipboard manager for Mac, iPhone and iPad that keeps everything you copy, searchable and synced across your devices",
+   "added": "2026-11-29",
+   "image": "https://pasteapp.io/black-friday-2026/opengraph-image.jpg?opengraph-image.11h1shrxc4g28.jpg",
+   "logo": "https://pasteapp.io/apple-icon.png?apple-icon.30lesxnlnsdqu.png"
+  },
+  {
+   "id": "pdf-pals",
+   "name": "PDF Pals",
+   "url": "https://pdfpals.com/buy",
+   "category": "ai",
+   "discount": "20% off Basic and Plus, Lifetime licence at $149",
+   "code": "BF20",
+   "starts": "2026-11-29",
+   "ends": "2026-12-01",
+   "description": "Mac app for asking questions about PDFs and documents, with answers that point to the source pages, using local models or your own API key",
+   "added": "2026-11-29",
+   "image": "https://pdfpals.com/assets/og-image-7.png?v=8"
   },
   {
    "id": "perfmatters",
