@@ -6,6 +6,9 @@ code: BF2026
 starts: 2026-11-25
 ends: 2026-12-02
 description: Code editors and IDEs such as IntelliJ IDEA, PyCharm, WebStorm and DataGrip, plus ReSharper for Visual Studio
-image:
-logo:
-relation: No relation
+image: https://blog.jetbrains.com/wp-content/uploads/2026/11/Blog-Social-Share-image-1280-720_ENG.png
+logo: https://blog.jetbrains.com/wp-content/themes/jetbrains/assets/img/favicons/apple-touch-icon.png
+relation: I found it and have no relation to it
+added: 2026-11-29
+submitter: meSingh
+source: #118

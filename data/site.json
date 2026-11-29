@@ -705,6 +705,20 @@
    "logo": "https://cdn.fliki.ai/public/favicon/apple-touch-icon.png?v=0.1"
   },
   {
+   "id": "flowbite",
+   "name": "Flowbite Pro",
+   "url": "https://flowbite.com/black-friday/",
+   "category": "design",
+   "discount": "A free year of TypeUI Creative with Flowbite Pro",
+   "code": "",
+   "starts": "2026-11-29",
+   "ends": "",
+   "description": "Tailwind CSS UI blocks, an admin dashboard and a Figma design system, sold as a one-time licence",
+   "added": "2026-11-29",
+   "image": "https://flowbite.com/images/og-image.png",
+   "logo": "https://flowbite.com/apple-touch-icon.png"
+  },
+  {
    "id": "flux-ui",
    "name": "Flux UI",
    "url": "https://fluxui.dev/pricing",
@@ -896,6 +910,20 @@
    "description": "A Mac system monitor that puts CPU, GPU, memory, disk, network, sensor and battery stats in the menu bar",
    "added": "2026-11-28",
    "image": "https://bjango.com/images/site-icons/bjango-cover.png"
+  },
+  {
+   "id": "jetbrains",
+   "name": "JetBrains IDEs",
+   "url": "https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/",
+   "category": "dev",
+   "discount": "40% off new annual individual IDE subscriptions",
+   "code": "BF2026",
+   "starts": "2026-11-25",
+   "ends": "2026-12-02",
+   "description": "Code editors and IDEs such as IntelliJ IDEA, PyCharm, WebStorm and DataGrip, plus ReSharper for Visual Studio",
+   "added": "2026-11-29",
+   "image": "https://blog.jetbrains.com/wp-content/uploads/2026/11/Blog-Social-Share-image-1280-720_ENG.png",
+   "logo": "https://blog.jetbrains.com/wp-content/themes/jetbrains/assets/img/favicons/apple-touch-icon.png"
   },
   {
    "id": "juxtacode",
