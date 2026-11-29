@@ -1125,6 +1125,18 @@
    "image": "https://mailscope.app/og.png"
   },
   {
+   "id": "mailsoftly",
+   "name": "Mailsoftly",
+   "url": "https://mailsoftly.com/black-friday/",
+   "category": "email",
+   "discount": "30% off the first year of yearly plans",
+   "code": "",
+   "starts": "2026-11-23",
+   "ends": "2026-11-30",
+   "description": "An email marketing and automation platform for sending campaigns, building segments and running automated emails",
+   "added": "2026-11-29"
+  },
+  {
    "id": "mailtrap",
    "name": "Mailtrap",
    "url": "https://mailtrap.io/blog/black-friday-software-deals-2026/",
