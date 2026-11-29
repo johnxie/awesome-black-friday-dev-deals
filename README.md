@@ -8,7 +8,7 @@ Black Friday 2026 deals on AI and developer tools.
 Grab a code, save some money, get back to building.
 
 <!-- stats:start -->
-**182 deals and counting** · last updated 29 Nov 2026
+**183 deals and counting** · last updated 29 Nov 2026
 <!-- stats:end -->
 
 **[Add your deal](https://github.com/meSingh/awesome-black-friday-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20Black%20Friday%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-11-27.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** · **[Star the list](https://github.com/meSingh/awesome-black-friday-dev-deals)** · **[Browse on dev.express](https://dev.express/black-friday/?utm_source=github&utm_medium=referral&utm_campaign=black-friday-2026)**
@@ -56,7 +56,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 - [SEO and marketing](#seo-and-marketing) (17): SEO, analytics, social and messaging tools
 - [Courses and books](#courses-and-books) (21): Courses, books and certifications for engineers
 - [Productivity](#productivity) (9): Tasks, notes, meetings, focus
-- [Mac and desktop apps](#mac-and-desktop-apps) (29): Utilities a developer keeps open all day
+- [Mac and desktop apps](#mac-and-desktop-apps) (30): Utilities a developer keeps open all day
 - [Security](#security) (6): Scanning, secrets, sign-in, privacy
 - [Other](#other) (2): Useful to developers and not covered above
 <!-- toc:end -->
@@ -295,6 +295,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [Tower](https://www.git-tower.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Git client for Mac and Windows | **Up to 50% off Tower Pro and Basic, first year** | Until&nbsp;6&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.git-tower.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [Transcrybe](https://transcrybe.app/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A Mac app that shows live translated subtitles for microphone and app audio | **50% off the lifetime license, $14.99 instead of $29.99** | 18&nbsp;Nov&nbsp;to&nbsp;2&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://transcrybe.app/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [Wins](https://wins.cool/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A Mac window manager for tiling, app previews and switching windows | **40% off new licenses and update renewals** with code `BF_26` | 27&nbsp;Nov&nbsp;to&nbsp;1&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://wins.cool/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
+| [Wishbar](https://wishbar.app/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A Mac menu bar app that builds small working widgets from a plain description, using your own ChatGPT or Claude account | **50% off, pay once, from $19** |  | [Get&nbsp;the&nbsp;deal](https://wishbar.app/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 
 ## Security
 
