@@ -1521,6 +1521,18 @@
    "logo": "https://public-files.gumroad.com/0aedv07xv4eat5ncuu4k5kdzyarx"
   },
   {
+   "id": "racknerd",
+   "name": "RackNerd",
+   "url": "https://www.racknerd.com/BlackFriday/",
+   "category": "hosting",
+   "discount": "KVM VPS from $15.98 a year, renews at the same price",
+   "code": "",
+   "starts": "2026-11-29",
+   "ends": "",
+   "description": "Budget hosting company offering KVM VPS, shared, reseller hosting and dedicated servers across several data centre locations",
+   "added": "2026-11-29"
+  },
+  {
    "id": "react-pdf-kit",
    "name": "React PDF Kit",
    "url": "https://www.react-pdf-kit.dev/pricing",
@@ -1561,6 +1573,20 @@
    "added": "2026-11-27",
    "image": "https://remotr.app/remotr.png?v=2",
    "logo": "https://remotr.app/favicon-128x128.png?v=4"
+  },
+  {
+   "id": "saasbold",
+   "name": "SaaSBold",
+   "url": "https://pimjo.com/black-friday-cyber-monday-deal",
+   "category": "starter",
+   "discount": "50% off all plans",
+   "code": "BLFCM2026",
+   "starts": "2026-11-29",
+   "ends": "2026-12-01",
+   "description": "Next.js SaaS boilerplate with sign-in, Stripe and Lemon Squeezy payments, admin and user dashboards and a Prisma database",
+   "added": "2026-11-29",
+   "image": "https://pimjo.com/images/black-friday/black-friday-og.jpg",
+   "logo": "https://pimjo.com/favicon.ico?favicon.0tiv04s9kirpf.ico"
   },
   {
    "id": "saasykit",

@@ -5,7 +5,10 @@ discount: 50% off all plans
 code: BLFCM2026
 starts: 2026-11-29
 ends: 2026-12-01
-description: Next.js SaaS boilerplate with sign-in, Stripe and Lemon Squeezy payments, admin and user dashboards and a Prisma database.
-image:
-logo:
-relation: No relation
+description: Next.js SaaS boilerplate with sign-in, Stripe and Lemon Squeezy payments, admin and user dashboards and a Prisma database
+image: https://pimjo.com/images/black-friday/black-friday-og.jpg
+logo: https://pimjo.com/favicon.ico?favicon.0tiv04s9kirpf.ico
+relation: I found it and have no relation to it
+added: 2026-11-29
+submitter: meSingh
+source: #112
