@@ -2,7 +2,7 @@
  "year": 2026,
  "blackFriday": "2026-11-27",
  "cyberMonday": "2026-11-30",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "submit": "https://github.com/meSingh/awesome-black-friday-dev-deals/issues/new?template=submit-deal.yml",
  "submitPr": "https://github.com/meSingh/awesome-black-friday-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20Black%20Friday%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-11-27.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A",
  "categories": [
@@ -21,10 +21,6 @@
   {
    "id": "hosting",
    "name": "Hosting and cloud"
-  },
-  {
-   "id": "data",
-   "name": "Databases and backend"
   },
   {
    "id": "email",
@@ -256,18 +252,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "bluechimp",
-   "name": "BlueChimp",
-   "url": "https://www.blue-chimp.com/pricing",
-   "category": "marketing",
-   "discount": "50% off Growth and Dealflow plans",
-   "code": "BFIntent",
-   "starts": "2026-11-27",
-   "ends": "2026-11-29",
-   "description": "Warm B2B lead finder that matches buyer intent signals with your LinkedIn network, with an MCP server for ChatGPT and Claude",
-   "added": ""
-  },
-  {
    "id": "boltai",
    "name": "BoltAI",
    "url": "https://boltai.com/pricing",
@@ -466,18 +450,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "creative-tim",
-   "name": "Creative Tim",
-   "url": "https://www.creative-tim.com/ui/black-friday-2026",
-   "category": "design",
-   "discount": "Up to 79% off everything",
-   "code": "",
-   "starts": "",
-   "ends": "2026-11-29",
-   "description": "UI kits, templates and AI app-building kits for web projects",
-   "added": "2026-11-26"
-  },
-  {
    "id": "cruip",
    "name": "Cruip",
    "url": "https://cruip.com/unlimited-access/",
@@ -555,19 +527,6 @@
    "added": "2026-11-27",
    "image": "https://desktime.com/static/og/pricing.png",
    "logo": "https://desktime.com/favicon/apple-touch-icon.png"
-  },
-  {
-   "id": "devart",
-   "name": "Devart",
-   "url": "https://www.devart.com/blackfriday.html",
-   "category": "data",
-   "discount": "40% off database tools, 20% off others with 20BF26",
-   "code": "40BF26",
-   "starts": "2026-11-18",
-   "ends": "2026-11-29",
-   "description": "Database tools such as dbForge Studio and data connectors for SQL Server, MySQL, PostgreSQL and Oracle",
-   "added": "2026-11-27",
-   "image": "https://cdn0.devart.com/images/og/devart-1200-630.png"
   },
   {
    "id": "device-mcp",
@@ -847,6 +806,20 @@
    "description": "A home server operating system built on TrueNAS for storage, apps and VMs",
    "added": "2026-11-27",
    "image": "https://hexos.com/images/og/home.jpg"
+  },
+  {
+   "id": "hol-guard",
+   "name": "HOL Guard",
+   "url": "https://hol.org/guard",
+   "category": "dev",
+   "discount": "30% off",
+   "code": "PROTECT-YOUR-AGENT",
+   "starts": "2026-11-25",
+   "ends": "",
+   "description": "A firewall for any AI agent that checks agent tool calls before they run",
+   "added": "2026-11-30",
+   "image": "https://hol.org/guard/og/landing",
+   "logo": "https://hol.org/points/apple-touch-icon.png"
   },
   {
    "id": "hostinger-vps",
@@ -1250,18 +1223,6 @@
    "ends": "2026-12-04",
    "description": "A domain registrar that also sells shared hosting, managed WordPress, email and SSL certificates",
    "added": "2026-11-28"
-  },
-  {
-   "id": "navicat",
-   "name": "Navicat",
-   "url": "https://www.navicat.com/en/",
-   "category": "data",
-   "discount": "30% off in the Navicat store",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-11-29",
-   "description": "Desktop database client for MySQL, PostgreSQL, SQL Server, Oracle, SQLite and MongoDB",
-   "added": "2026-11-27"
   },
   {
    "id": "notra",
