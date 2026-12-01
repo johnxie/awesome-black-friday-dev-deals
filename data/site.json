@@ -2,7 +2,7 @@
  "year": 2026,
  "blackFriday": "2026-11-27",
  "cyberMonday": "2026-11-30",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "submit": "https://github.com/meSingh/awesome-black-friday-dev-deals/issues/new?template=submit-deal.yml",
  "submitPr": "https://github.com/meSingh/awesome-black-friday-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20Black%20Friday%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-11-27.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A",
  "categories": [
@@ -109,20 +109,6 @@
    "ends": "2026-12-04",
    "description": "Video courses on web development, cloud and agentic software development",
    "added": "2026-11-26"
-  },
-  {
-   "id": "agnt",
-   "name": "AGNT",
-   "url": "https://agnt.gg/pricing",
-   "category": "ai",
-   "discount": "40% off the first year of yearly plans",
-   "code": "BLACKFRIDAY",
-   "starts": "2026-11-18",
-   "ends": "2026-11-30",
-   "description": "Desktop AI agent platform for building agents and workflows that run on your computer or a dedicated cloud instance",
-   "added": "2026-11-27",
-   "image": "https://agnt.gg/assets/social/agnt-social-card.png",
-   "logo": "https://agnt.gg/assets/social/agnt-logo-512.png"
   },
   {
    "id": "akev",
@@ -240,18 +226,6 @@
    "image": "https://www.beehiiv.com/black-friday-2026/og.png"
   },
   {
-   "id": "bettertouchtool",
-   "name": "BetterTouchTool",
-   "url": "https://folivora.ai/",
-   "category": "desktop",
-   "discount": "Up to 40% off",
-   "code": "",
-   "starts": "",
-   "ends": "2026-11-30",
-   "description": "Mac utility for customising trackpad gestures, keyboard shortcuts and window snapping",
-   "added": "2026-11-26"
-  },
-  {
    "id": "boltai",
    "name": "BoltAI",
    "url": "https://boltai.com/pricing",
@@ -278,20 +252,6 @@
    "added": "2026-11-27",
    "image": "https://bordfeed.com/marketing/og/black-friday.png",
    "logo": "https://bordfeed.com/icon-192.png"
-  },
-  {
-   "id": "boxcompute",
-   "name": "BoxCompute",
-   "url": "https://boxcompute.ai/",
-   "category": "ai",
-   "discount": "$15.99/month for life instead of $16.99, 20 places",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-11-30",
-   "description": "Cloud Linux computers for AI agents, which Claude Code, Codex or Cursor can use over MCP",
-   "added": "2026-11-27",
-   "image": "https://boxcompute.ai/boxcompute-og-boxi.jpg",
-   "logo": "https://boxcompute.ai/apple-touch-icon-180.png"
   },
   {
    "id": "checkview",
@@ -400,18 +360,6 @@
    "image": "https://codifycli.com/og.png"
   },
   {
-   "id": "colossyan",
-   "name": "Colossyan",
-   "url": "https://www.colossyan.com/pricing",
-   "category": "media",
-   "discount": "40% off your first year of Professional",
-   "code": "BLACKFRIDAY40",
-   "starts": "",
-   "ends": "2026-11-30",
-   "description": "AI avatar video generator aimed at training and enablement content",
-   "added": "2026-11-26"
-  },
-  {
    "id": "cometapi",
    "name": "CometAPI",
    "url": "https://www.cometapi.com/campaigns/black-friday",
@@ -450,31 +398,6 @@
    "added": "2026-11-30",
    "image": "https://www.craft.do/craft_og.png",
    "logo": "https://www.craft.do/images/favicon-large.png"
-  },
-  {
-   "id": "creatify",
-   "name": "Creatify",
-   "url": "https://creatify.ai/pricing",
-   "category": "media",
-   "discount": "Up to 50% off annual plans",
-   "code": "",
-   "starts": "",
-   "ends": "2026-11-30",
-   "description": "AI video ad generator that builds short marketing videos from a product URL",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "cruip",
-   "name": "Cruip",
-   "url": "https://cruip.com/unlimited-access/",
-   "category": "design",
-   "discount": "50% off the Classic and Modern template bundles",
-   "code": "",
-   "starts": "2026-11-28",
-   "ends": "2026-11-30",
-   "description": "Tailwind CSS templates for websites, landing pages and dashboards in HTML, React, Next.js and Vue, sold one by one or as bundles",
-   "added": "2026-11-28",
-   "logo": "https://cruip.com/favicon/apple-touch-icon.png"
   },
   {
    "id": "dashlane",
@@ -663,20 +586,6 @@
    "logo": "https://leanpub.com/apple-touch-icon.png"
   },
   {
-   "id": "flavio-copes-courses",
-   "name": "Flavio Copes courses",
-   "url": "https://flaviocopes.com/black-friday/",
-   "category": "learn",
-   "discount": "AI Workshop $99 (was $299), 4 masterclasses $49 (was $76)",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-11-30",
-   "description": "A video course on building software with AI coding agents, plus text masterclasses on TypeScript, React, Git and the AHA Stack",
-   "added": "2026-11-27",
-   "image": "https://flaviocopes.com/img/og.png",
-   "logo": "https://flaviocopes.com/img/apple-touch-icon.png"
-  },
-  {
    "id": "fliki",
    "name": "Fliki",
    "url": "https://fliki.ai/pricing",
@@ -703,32 +612,6 @@
    "added": "2026-11-29",
    "image": "https://flowbite.com/images/og-image.png",
    "logo": "https://flowbite.com/apple-touch-icon.png"
-  },
-  {
-   "id": "flux-ui",
-   "name": "Flux UI",
-   "url": "https://fluxui.dev/pricing",
-   "category": "design",
-   "discount": "Up to 40% off every Pro plan",
-   "code": "",
-   "starts": "",
-   "ends": "2026-11-30",
-   "description": "UI component library for Laravel Livewire with free and paid Pro components",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "frameos",
-   "name": "FrameOS",
-   "url": "https://www.tryframeos.com/",
-   "category": "desktop",
-   "discount": "50% off, $19 instead of $39",
-   "code": "BLACKFRIDAY26",
-   "starts": "2026-11-26",
-   "ends": "2026-11-30",
-   "description": "A Mac app that records an iPhone or Android screen with your camera and edits it into a demo video",
-   "added": "2026-11-27",
-   "image": "https://www.tryframeos.com/og-v7.png",
-   "logo": "https://www.tryframeos.com/images/frameos-app-icon.png"
   },
   {
    "id": "frontkit",
@@ -859,18 +742,6 @@
    "description": "Desktop app for intercepting, inspecting and rewriting HTTP and HTTPS traffic from browsers, apps and servers",
    "added": "2026-11-27",
    "logo": "https://httptoolkit.com/apple-touch-icon.png"
-  },
-  {
-   "id": "hypefury",
-   "name": "Hypefury",
-   "url": "https://hypefury.com/features-pricing",
-   "category": "marketing",
-   "discount": "40% off Creator or Pro for 2 months",
-   "code": "BLACKFRIDAY40",
-   "starts": "",
-   "ends": "2026-11-30",
-   "description": "Scheduling and automation tool for posting to X, LinkedIn and other social platforms",
-   "added": "2026-11-26"
   },
   {
    "id": "iknow-suite",
@@ -1012,20 +883,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "laravel-herd-and-tinkerwell",
-   "name": "Laravel Herd and Tinkerwell",
-   "url": "https://beyondco.de/black-friday",
-   "category": "dev",
-   "discount": "Up to 33% off yearly plans, 25% off Tinkerwell Lifetime",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-11-30",
-   "description": "A local PHP and Laravel development environment and a code runner for PHP, both from Beyond Code",
-   "added": "2026-11-27",
-   "image": "https://beyondco.de/img/black-friday-2026.png",
-   "logo": "https://beyondco.de/img/favicon/apple-touch-icon-180x180.png?v=200601121715"
-  },
-  {
    "id": "let-s-go-by-alex-edwards",
    "name": "Let's Go by Alex Edwards",
    "url": "https://lets-go.alexedwards.net/",
@@ -1097,31 +954,6 @@
    "ends": "2026-12-18",
    "description": "Email marketing platform with automation, landing pages and an API",
    "added": "2026-11-26"
-  },
-  {
-   "id": "mailscope",
-   "name": "MailScope",
-   "url": "https://mailscope.app/blackfriday",
-   "category": "dev",
-   "discount": "$19 instead of $29",
-   "code": "BF2026",
-   "starts": "2026-11-27",
-   "ends": "2026-11-30",
-   "description": "A Mac app that catches development emails locally so you can preview and check them before they reach real inboxes",
-   "added": "2026-11-27",
-   "image": "https://mailscope.app/og.png"
-  },
-  {
-   "id": "mailsoftly",
-   "name": "Mailsoftly",
-   "url": "https://mailsoftly.com/black-friday/",
-   "category": "email",
-   "discount": "30% off the first year of yearly plans",
-   "code": "",
-   "starts": "2026-11-23",
-   "ends": "2026-11-30",
-   "description": "An email marketing and automation platform for sending campaigns, building segments and running automated emails",
-   "added": "2026-11-29"
   },
   {
    "id": "mailtrap",
@@ -1201,32 +1033,6 @@
    "added": "2026-11-29"
   },
   {
-   "id": "mole",
-   "name": "Mole",
-   "url": "https://mole.fit/",
-   "category": "desktop",
-   "discount": "20% off the one-time license",
-   "code": "",
-   "starts": "2026-11-25",
-   "ends": "2026-11-30",
-   "description": "Native Mac app that cleans developer and AI tool caches, uninstalls apps and maps disk space",
-   "added": "2026-11-27",
-   "image": "https://mole.fit/img/og-cover.jpg?v=259e64b2",
-   "logo": "https://mole.fit/img/favicon-mole-192-ba32c29d.png"
-  },
-  {
-   "id": "name-com",
-   "name": "Name.com",
-   "url": "https://www.name.com/promo/cyber-monday",
-   "category": "hosting",
-   "discount": "$6.99 .com registrations",
-   "code": "",
-   "starts": "",
-   "ends": "2026-11-30",
-   "description": "Domain registrar",
-   "added": "2026-11-26"
-  },
-  {
    "id": "namecheap",
    "name": "Namecheap",
    "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
@@ -1251,20 +1057,6 @@
    "added": "2026-11-27",
    "image": "https://www.usenotra.com/og/pricing.png",
    "logo": "https://www.usenotra.com/apple-icon.png"
-  },
-  {
-   "id": "nuelink",
-   "name": "Nuelink",
-   "url": "https://nuelink.com/pricing",
-   "category": "marketing",
-   "discount": "6 months free on yearly plans, or 25% off 3 months",
-   "code": "BFCM26",
-   "starts": "2026-11-27",
-   "ends": "2026-11-30",
-   "description": "Schedules and automates posts across social media accounts, with an API",
-   "added": "2026-11-27",
-   "image": "https://nuelink.com/img/nuelink-social-share-image.png",
-   "logo": "https://nuelink.com/img/favicon/apple-icon-180x180.png"
   },
   {
    "id": "numberotp",
@@ -1319,19 +1111,6 @@
    "logo": "https://unclutterapp.com/images/bundle/ouym2026/favicon@2x.png"
   },
   {
-   "id": "opencomputer",
-   "name": "OpenComputer",
-   "url": "https://opencomputer.dev/blog/black-friday-2026/",
-   "category": "dev",
-   "discount": "50% off Pro and Max plus double minutes",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-11-30",
-   "description": "Open-source cloud coding agent: mention @Computer in Slack and it runs Claude Code or Codex on a cloud machine and opens a pull request",
-   "added": "2026-11-28",
-   "image": "https://opencomputer.dev/campaigns/factory/og-v9.png"
-  },
-  {
    "id": "otter-ai",
    "name": "Otter.ai",
    "url": "https://otter.ai/pricing",
@@ -1342,20 +1121,6 @@
    "ends": "",
    "description": "AI meeting note-taker that records, transcribes and summarises calls",
    "added": "2026-11-26"
-  },
-  {
-   "id": "pake",
-   "name": "Pake",
-   "url": "https://pake.run/",
-   "category": "dev",
-   "discount": "20% off the one-time license",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-11-30",
-   "description": "Desktop app that turns any website into a lightweight Mac, Windows or Linux app, built on the open-source Pake CLI",
-   "added": "2026-11-27",
-   "image": "https://pake.run/img/og.png?v=8bd005e6d311",
-   "logo": "https://pake.run/img/apple-touch-icon.png?v=05cf7dbb11d7"
   },
   {
    "id": "parallels-desktop",
@@ -1425,20 +1190,6 @@
    "logo": "https://piccalil.li/favicons/apple-touch-icon.png"
   },
   {
-   "id": "picmal",
-   "name": "Picmal",
-   "url": "https://picmal.app/",
-   "category": "desktop",
-   "discount": "50% off the one-time license",
-   "code": "",
-   "starts": "2026-11-28",
-   "ends": "2026-11-30",
-   "description": "A Mac app that converts, compresses and edits images, video, audio and PDFs locally, without uploading files anywhere",
-   "added": "2026-11-28",
-   "image": "https://picmal.app/_astro/og.DVYHrddZ.png",
-   "logo": "https://picmal.app/apple-touch-icon.png"
-  },
-  {
    "id": "pictory",
    "name": "Pictory",
    "url": "https://pictory.ai/pricing",
@@ -1448,18 +1199,6 @@
    "starts": "",
    "ends": "",
    "description": "AI tool that turns scripts and articles into videos, with an API and MCP server",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "pigeonify",
-   "name": "Pigeonify",
-   "url": "https://www.pigeonify.com/",
-   "category": "email",
-   "discount": "50% off all paid plans",
-   "code": "BLACKFRIDAY",
-   "starts": "",
-   "ends": "2026-11-30",
-   "description": "Email platform for marketing campaigns and transactional email with a developer API",
    "added": "2026-11-26"
   },
   {
@@ -1511,19 +1250,6 @@
    "added": "2026-11-28",
    "image": "https://polypane.app/og-custom/black-friday-live.png",
    "logo": "https://polypane.app/icons/icon-512x512.png?v=5df5528946772487a6ab462ff2125f26"
-  },
-  {
-   "id": "postnitro",
-   "name": "PostNitro",
-   "url": "https://postnitro.ai/plans",
-   "category": "marketing",
-   "discount": "40% off Creator+ and Team+ yearly plans",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-11-30",
-   "description": "Tool for designing carousels and social posts, then scheduling and publishing them to social accounts",
-   "added": "2026-11-27",
-   "image": "https://postnitro.ai/images/og/postnitro-homepage-facebook.png"
   },
   {
    "id": "proton",
@@ -1616,19 +1342,6 @@
    "logo": "https://www.purevpn.com/wp-content/uploads/2023/02/cropped-pvpn-favicon-img-192x192.png"
   },
   {
-   "id": "python-morsels",
-   "name": "Python Morsels",
-   "url": "https://www.pythonmorsels.com/lifetime-access-sale/",
-   "category": "learn",
-   "discount": "Lifetime access for one payment of $649",
-   "code": "",
-   "starts": "2026-11-29",
-   "ends": "2026-11-30",
-   "description": "Weekly Python exercises, screencasts and recall questions for developers who already know the basics",
-   "added": "2026-11-29",
-   "image": "https://www.pythonmorsels.com/static/images/social/lifetime-sale-card.9ddefdff72e6.png"
-  },
-  {
    "id": "quietcraft-ui-pro",
    "name": "QuietCraft UI Pro",
    "url": "https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST50",
@@ -1681,20 +1394,6 @@
    "added": "2026-11-28",
    "image": "https://refer.is/images/social/default.png",
    "logo": "https://refer.is/images/icon-512.png"
-  },
-  {
-   "id": "remotr",
-   "name": "Remotr",
-   "url": "https://remotr.app/",
-   "category": "desktop",
-   "discount": "30% off Personal and Pro",
-   "code": "1RDUW7I6",
-   "starts": "2026-11-27",
-   "ends": "2026-11-30",
-   "description": "Access your Mac from Windows over RDP, with clipboard sharing and multilingual input",
-   "added": "2026-11-27",
-   "image": "https://remotr.app/remotr.png?v=2",
-   "logo": "https://remotr.app/favicon-128x128.png?v=4"
   },
   {
    "id": "saasbold",
@@ -1761,20 +1460,6 @@
    "description": "A screen recorder for Mac that adds automatic zooms, cursor motion and framing to product demos and tutorials",
    "added": "2026-11-28",
    "logo": "https://screen.studio/landing/brand/apple-touch-icon.png"
-  },
-  {
-   "id": "screenpipe",
-   "name": "Screenpipe",
-   "url": "https://screenpipe.com/black-friday",
-   "category": "ai",
-   "discount": "20% off the first year of annual plans",
-   "code": "",
-   "starts": "2026-11-25",
-   "ends": "2026-11-30",
-   "description": "Open-source app that records your screen and audio locally so AI agents can use your work history as context over MCP",
-   "added": "2026-11-27",
-   "image": "https://screenpipe.com/opengraph-image.png?dc09ad789df8185f",
-   "logo": "https://screenpipe.com/apple-icon.png?f227f1ed1b048a3c"
   },
   {
    "id": "screensage-pro",
@@ -1903,33 +1588,6 @@
    "own": true
   },
   {
-   "id": "sindre-sorhus-apps",
-   "name": "Sindre Sorhus apps",
-   "url": "https://sindresorhus.com/apps/discounts",
-   "category": "desktop",
-   "discount": "Up to 50% off 16 Mac apps",
-   "code": "",
-   "starts": "2026-11-24",
-   "ends": "2026-11-30",
-   "description": "Mac utilities by Sindre Sorhus, including Supercharge, Velja, Dato, Pure Paste and Aiko",
-   "added": "2026-11-27",
-   "image": "https://sindresorhus.com/og/apps/discounts.jpg?v=83be97d58de27857",
-   "logo": "https://sindresorhus.com/apple-touch-icon.png"
-  },
-  {
-   "id": "sitelemetry",
-   "name": "Sitelemetry",
-   "url": "https://sitelemetry.com/pricing",
-   "category": "marketing",
-   "discount": "50% off new paid plans and audit credit packs",
-   "code": "",
-   "starts": "2026-11-28",
-   "ends": "2026-11-30",
-   "description": "Website audit tool covering security, technical SEO, AI visibility, accessibility and performance",
-   "added": "2026-11-28",
-   "image": "https://sitelemetry.com/og.png"
-  },
-  {
    "id": "siter-io",
    "name": "Siter.io",
    "url": "https://siter.io/black-friday",
@@ -1953,18 +1611,6 @@
    "description": "A Mac screen recorder and video editor with device frames, zooms and captions",
    "added": "2026-11-27",
    "image": "https://www.smoothcapture.app/og/pricing.png"
-  },
-  {
-   "id": "spinupwp",
-   "name": "SpinupWP",
-   "url": "https://spinupwp.com/pricing/",
-   "category": "hosting",
-   "discount": "50% off your first 6 months",
-   "code": "",
-   "starts": "",
-   "ends": "2026-11-30",
-   "description": "Server control panel for running WordPress sites on your own cloud servers",
-   "added": "2026-11-26"
   },
   {
    "id": "ssojet",
@@ -2003,32 +1649,6 @@
    "ends": "2026-12-04",
    "description": "A startup directory with 33,000+ listings, where homepage features put a product in front of people browsing new startups",
    "added": "2026-11-26"
-  },
-  {
-   "id": "staxa",
-   "name": "Staxa",
-   "url": "https://staxa.dev/#pricing",
-   "category": "hosting",
-   "discount": "50% off first 3 months of Starter or Growth",
-   "code": "STAXABF50",
-   "starts": "2026-11-27",
-   "ends": "2026-11-30",
-   "description": "Hosting for SaaS with an isolated app, database, subdomain and SSL for each customer, set up from a dashboard or one API call",
-   "added": ""
-  },
-  {
-   "id": "stepgrab",
-   "name": "StepGrab",
-   "url": "https://stepgrab.net/black-friday/",
-   "category": "productivity",
-   "discount": "Up to 40% off Pro Lifetime",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-11-30",
-   "description": "A Mac and Windows app that records your clicks and turns them into a step by step guide with screenshots",
-   "added": "2026-11-27",
-   "image": "https://stepgrab.net/og-image.png",
-   "logo": "https://stepgrab.net/icon.png"
   },
   {
    "id": "synthesia",
@@ -2131,20 +1751,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "testomato",
-   "name": "Testomato",
-   "url": "https://testomato.com/black-friday/",
-   "category": "dev",
-   "discount": "50% off the first year of every plan",
-   "code": "BF2026",
-   "starts": "2026-11-23",
-   "ends": "2026-11-30",
-   "description": "Uptime, content, SSL and response time monitoring for websites, with alerts to email, Slack, Teams and Discord",
-   "added": "2026-11-27",
-   "image": "https://testomato.com/og-image.png",
-   "logo": "https://testomato.com/icons/apple-touch-icon.png"
-  },
-  {
    "id": "the-low-tech-guys",
    "name": "The low-tech guys apps",
    "url": "https://lowtechguys.com/blackfriday",
@@ -2156,18 +1762,6 @@
    "description": "Mac utilities from two brothers, including Lunar, rcmd, Clop and Cling",
    "added": "2026-11-27",
    "image": "https://img.panaitiu.com/_/1200/plain/https://lowtechguys.com/static/img/blackfriday-screenshot.png"
-  },
-  {
-   "id": "things",
-   "name": "Things",
-   "url": "https://culturedcode.com/things/",
-   "category": "productivity",
-   "discount": "30% off",
-   "code": "",
-   "starts": "2026-11-23",
-   "ends": "2026-11-30",
-   "description": "Personal task manager for Mac, iPhone and iPad",
-   "added": "2026-11-26"
   },
   {
    "id": "three-js-journey",
@@ -2245,20 +1839,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "unraid",
-   "name": "Unraid",
-   "url": "https://unraid.net/pricing",
-   "category": "other",
-   "discount": "Up to 25% off Starter and Unleashed licenses",
-   "code": "",
-   "starts": "2026-11-25",
-   "ends": "2026-11-30",
-   "description": "An operating system for home servers and NAS boxes that runs storage, Docker apps and VMs",
-   "added": "2026-11-27",
-   "image": "https://account.unraid.net/seo-unraid.png",
-   "logo": "https://account.unraid.net/apple-touch-icon.png"
-  },
-  {
    "id": "unspam",
    "name": "Unspam",
    "url": "https://unspam.email/black-friday",
@@ -2296,18 +1876,6 @@
    "description": "Turns a screen recording of a workflow into a step by step guide or SOP",
    "added": "2026-11-27",
    "image": "https://video2docs.com/assets/og_image.png"
-  },
-  {
-   "id": "visibility-so",
-   "name": "Visibility.so",
-   "url": "https://visibility.so/black-friday/",
-   "category": "marketing",
-   "discount": "50% off your first month or year",
-   "code": "BLACKFRIDAY50",
-   "starts": "",
-   "ends": "2026-11-30",
-   "description": "SEO platform with AI agents that propose changes for search and AI answer visibility",
-   "added": "2026-11-26"
   },
   {
    "id": "vue-pdf-viewer",
