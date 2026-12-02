@@ -60,6 +60,7 @@ readme = swap(readme, 'deals', sections.join('\n\n') || '_No deals yet. Yours co
 readme = swap(readme, 'ended', missed);
 writeFileSync(new URL('README.md', root), readme);
 
+const entry = ({ id, name, url, category, discount, code, starts, ends, description, added, own, image, logo, noutm }) => ({ id, name, url, category, discount, code, starts, ends, description, added, ...(own ? { own: true } : {}), ...(image ? { image } : {}), ...(logo ? { logo } : {}), ...(noutm ? { noutm: true } : {}) });
 const site = {
   year: YEAR,
   blackFriday: BLACK_FRIDAY,
@@ -68,7 +69,8 @@ const site = {
   submit: `https://github.com/${REPO}/issues/new?template=submit-deal.yml`,
   submitPr: submitUrl(REPO),
   categories: CATEGORIES.filter((c) => shown.some((d) => d.category === c.id)).map(({ id, name }) => ({ id, name })),
-  deals: shown.map(({ id, name, url, category, discount, code, starts, ends, description, added, own, image, logo, noutm }) => ({ id, name, url, category, discount, code, starts, ends, description, added, ...(own ? { own: true } : {}), ...(image ? { image } : {}), ...(logo ? { logo } : {}), ...(noutm ? { noutm: true } : {}) })),
+  deals: shown.map(entry),
+  ended: ended.map(entry),
 };
 writeFileSync(new URL('data/site.json', root), JSON.stringify(site, null, 1) + '\n');
 console.log(`Built README and data/site.json: ${shown.length} live or upcoming, ${deals.length - shown.length} ended.`);
