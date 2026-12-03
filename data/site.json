@@ -2,7 +2,7 @@
  "year": 2026,
  "blackFriday": "2026-11-27",
  "cyberMonday": "2026-11-30",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "submit": "https://github.com/meSingh/awesome-black-friday-dev-deals/issues/new?template=submit-deal.yml",
  "submitPr": "https://github.com/meSingh/awesome-black-friday-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20Black%20Friday%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-11-27.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A",
  "categories": [
@@ -56,19 +56,6 @@
   }
  ],
  "deals": [
-  {
-   "id": "abctab",
-   "name": "AbcTab",
-   "url": "https://solocraft.app/abctab",
-   "category": "desktop",
-   "discount": "50% off Pro Lifetime, $4.99 instead of $9.90",
-   "code": "BF50",
-   "starts": "2026-11-27",
-   "ends": "2026-12-02",
-   "description": "A Mac app switcher with letter jump and lists of windows and terminal tabs",
-   "added": "2026-11-27",
-   "image": "https://solocraft.app/assets/og-abctab-en.png"
-  },
   {
    "id": "abstract-api",
    "name": "Abstract API",
@@ -236,20 +223,6 @@
    "added": "2026-11-27"
   },
   {
-   "id": "codecademy",
-   "name": "Codecademy",
-   "url": "https://www.codecademy.com/pricing",
-   "category": "learn",
-   "discount": "60% off a year of Pro or Pro Student",
-   "code": "BF2026",
-   "starts": "2026-11-29",
-   "ends": "2026-12-02",
-   "description": "Interactive coding courses and career paths in the browser, covering Python, JavaScript, SQL, data science and more",
-   "added": "2026-11-29",
-   "image": "https://images.codecademy.com/social/logo-codecademy-social.png",
-   "logo": "https://www.codecademy.com/apple-touch-icon.png"
-  },
-  {
    "id": "cometapi",
    "name": "CometAPI",
    "url": "https://www.cometapi.com/campaigns/black-friday",
@@ -326,20 +299,6 @@
    "added": "2026-11-27",
    "image": "https://desktime.com/static/og/pricing.png",
    "logo": "https://desktime.com/favicon/apple-touch-icon.png"
-  },
-  {
-   "id": "device-mcp",
-   "name": "Device MCP",
-   "url": "https://devicemcp.ai/",
-   "category": "ai",
-   "discount": "30% off all plans",
-   "code": "BF2026",
-   "starts": "2026-11-27",
-   "ends": "2026-12-02",
-   "description": "An MCP server that lets AI agents use your iPhone or iPad",
-   "added": "2026-11-27",
-   "image": "https://devicemcp.ai/media/og.jpg",
-   "logo": "https://devicemcp.ai/apple-touch-icon.png"
   },
   {
    "id": "devutils",
@@ -553,20 +512,6 @@
    "image": "https://bjango.com/images/site-icons/bjango-cover.png"
   },
   {
-   "id": "jetbrains",
-   "name": "JetBrains IDEs",
-   "url": "https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/",
-   "category": "dev",
-   "discount": "40% off new annual individual IDE subscriptions",
-   "code": "BF2026",
-   "starts": "2026-11-25",
-   "ends": "2026-12-02",
-   "description": "Code editors and IDEs such as IntelliJ IDEA, PyCharm, WebStorm and DataGrip, plus ReSharper for Visual Studio",
-   "added": "2026-11-29",
-   "image": "https://blog.jetbrains.com/wp-content/uploads/2026/11/Blog-Social-Share-image-1280-720_ENG.png",
-   "logo": "https://blog.jetbrains.com/wp-content/themes/jetbrains/assets/img/favicons/apple-touch-icon.png"
-  },
-  {
    "id": "krea",
    "name": "Krea",
    "url": "https://www.krea.ai/pricing",
@@ -666,20 +611,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "mailtrap",
-   "name": "Mailtrap",
-   "url": "https://mailtrap.io/blog/black-friday-software-deals-2026/",
-   "category": "email",
-   "discount": "Extra 15% off annual plans",
-   "code": "BFCM26",
-   "starts": "2026-11-26",
-   "ends": "2026-12-02",
-   "description": "Email platform for sending, testing and marketing email, with an API, SMTP and a sandbox for test mail",
-   "added": "2026-11-28",
-   "image": "https://mailtrap.io/app/uploads/2026/11/Social-Media-Banner@2x.png",
-   "logo": "https://mailtrap.io/app/themes/mailtrap/images/favicon/apple-touch-icon.png?v=3"
-  },
-  {
    "id": "makerkit",
    "name": "MakerKit",
    "url": "https://makerkit.dev/pricing",
@@ -740,20 +671,6 @@
    "ends": "2026-12-04",
    "description": "A domain registrar that also sells shared hosting, managed WordPress, email and SSL certificates",
    "added": "2026-11-28"
-  },
-  {
-   "id": "notra",
-   "name": "Notra",
-   "url": "https://www.usenotra.com/pricing",
-   "category": "marketing",
-   "discount": "25% off every paid plan for 6 months",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-12-02",
-   "description": "AI visibility tool that shows whether ChatGPT, Claude, Gemini and Google AI recommend your brand, and tracks AI crawler and referral traffic",
-   "added": "2026-11-27",
-   "image": "https://www.usenotra.com/og/pricing.png",
-   "logo": "https://www.usenotra.com/apple-icon.png"
   },
   {
    "id": "nuntly",
@@ -817,19 +734,6 @@
    "description": "Software that runs Windows, Linux and other operating systems in virtual machines on a Mac",
    "added": "2026-11-28",
    "logo": "https://www.parallels.com/static/pl/typo3conf/ext/prls_theme/Resources/Public/theme/res/img/favicon/apple-touch-icon.png"
-  },
-  {
-   "id": "perfmatters",
-   "name": "Perfmatters",
-   "url": "https://perfmatters.io/",
-   "category": "dev",
-   "discount": "30% off",
-   "code": "BLACKFRIDAY",
-   "starts": "2026-11-27",
-   "ends": "2026-12-02",
-   "description": "WordPress plugin for speeding up sites by turning off unused scripts and delaying JavaScript",
-   "added": "2026-11-27",
-   "image": "https://perfmatters.io/wp-content/uploads/2022/07/perfmatters-social-v3.png"
   },
   {
    "id": "piccalilli",
@@ -1058,20 +962,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "seopress",
-   "name": "SEOPress",
-   "url": "https://www.seopress.org/pricing/",
-   "category": "marketing",
-   "discount": "PRO for unlimited sites at $99 a year, down from $149",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-12-02",
-   "description": "A WordPress plugin for titles, sitemaps, schema and other on-site SEO settings",
-   "added": "2026-11-27",
-   "image": "https://www.seopress.org/wp-content/uploads/2021/09/pricing-en@2x.jpg",
-   "logo": "https://www.seopress.org/wp-content/themes/blackhat2026/assets/img/icons/apple-touch-icon.png"
-  },
-  {
    "id": "sequenzy",
    "name": "Sequenzy",
    "url": "https://www.sequenzy.com/black-friday",
@@ -1220,18 +1110,6 @@
    "added": "2026-11-28"
   },
   {
-   "id": "talk-python-training",
-   "name": "Talk Python Training",
-   "url": "https://training.talkpython.fm/black-friday-2026",
-   "category": "learn",
-   "discount": "20% off the Everything Bundle, 58% off the starter bundle",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-12-02",
-   "description": "Python video courses on web frameworks, data, testing, async and programming with AI agents",
-   "added": "2026-11-27"
-  },
-  {
    "id": "tangrid",
    "name": "Tangrid",
    "url": "https://tangrid.app/",
@@ -1257,18 +1135,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "three-js-journey",
-   "name": "Three.js Journey",
-   "url": "https://threejs-journey.com/",
-   "category": "learn",
-   "discount": "50% off every course",
-   "code": "",
-   "starts": "",
-   "ends": "2026-12-02",
-   "description": "Video course on Three.js, WebGL and WebGPU by Bruno Simon",
-   "added": "2026-11-26"
-  },
-  {
    "id": "tower",
    "name": "Tower",
    "url": "https://www.git-tower.com/",
@@ -1279,19 +1145,6 @@
    "ends": "2026-12-06",
    "description": "Git client for Mac and Windows",
    "added": "2026-11-26"
-  },
-  {
-   "id": "transcrybe",
-   "name": "Transcrybe",
-   "url": "https://transcrybe.app/",
-   "category": "desktop",
-   "discount": "50% off the lifetime license, $14.99 instead of $29.99",
-   "code": "",
-   "starts": "2026-11-18",
-   "ends": "2026-12-02",
-   "description": "A Mac app that shows live translated subtitles for microphone and app audio",
-   "added": "2026-11-27",
-   "image": "https://transcrybe.app/images/transcrybe-social-card.png"
   },
   {
    "id": "turbostarter",
@@ -1318,20 +1171,6 @@
    "added": "2026-11-27",
    "image": "https://image.social/get?url=typingmind.com",
    "logo": "https://www.typingmind.com/apple-icon-180x180.png"
-  },
-  {
-   "id": "vue-school",
-   "name": "Vue School",
-   "url": "https://vueschool.io/sales/blackfriday",
-   "category": "learn",
-   "discount": "75% off Vue School Premium with Unlearn.dev, $149",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-12-02",
-   "description": "Video courses on Vue, Nuxt, Pinia, TypeScript and the tools around them",
-   "added": "2026-11-27",
-   "image": "https://vueschool.io/images/blackfriday/og-2026-mega-deal.jpg",
-   "logo": "https://vueschool.io/apple-touch-icon.png"
   },
   {
    "id": "whizi",
